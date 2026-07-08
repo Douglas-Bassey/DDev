@@ -1,0 +1,463 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+:root{
+    --primary:#4F46E5;
+    --primary-dark:#4338CA;
+    --success:#22C55E;
+    --danger:#EF4444;
+    --warning:#F59E0B;
+
+    --bg:#F8FAFC;
+    --surface:#FFFFFF;
+
+    --text:#0F172A;
+    --text-light:#64748B;
+
+    --border:#E2E8F0;
+
+    --radius:18px;
+
+    --shadow:
+    0 10px 25px rgba(15,23,42,.06);
+
+    --transition:.3s ease;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    padding-bottom:90px;
+}
+
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#CBD5E1;
+    border-radius:20px;
+}
+
+
+/* Links */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* Section spacing */
+
+section{
+
+    margin-bottom:30px;
+
+}
+
+
+/* ===========================
+HEADER
+=========================== */
+
+header h3{
+
+    font-weight:700;
+
+}
+
+header p{
+
+    color:var(--text-light);
+
+    font-size:.92rem;
+
+}
+
+
+/* ===========================
+CARD
+=========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    transition:var(--transition);
+
+    background:var(--surface);
+
+}
+
+.card:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ===========================
+BUTTONS
+=========================== */
+
+.btn{
+
+    border-radius:14px;
+
+    padding:.8rem 1rem;
+
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+/* ===========================
+PROGRESS
+=========================== */
+
+.progress{
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    background:#E2E8F0;
+
+}
+
+.progress-bar{
+
+    background:var(--primary);
+
+    transition:width .5s ease;
+
+}
+
+
+/* ===========================
+HABIT CARD
+=========================== */
+
+.habit-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.habit-card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.habit-title{
+
+    font-weight:600;
+
+}
+
+.habit-category{
+
+    font-size:.8rem;
+
+    color:var(--text-light);
+
+}
+
+.habit-streak{
+
+    color:var(--warning);
+
+    font-weight:600;
+
+}
+
+
+/* Complete Button */
+
+.complete-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#EEF2FF;
+
+    color:var(--primary);
+
+    transition:.25s;
+
+}
+
+.complete-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+
+/* ===========================
+NOTES
+=========================== */
+
+.note-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.note-title{
+
+    font-weight:600;
+
+}
+
+.note-preview{
+
+    color:var(--text-light);
+
+    font-size:.9rem;
+
+}
+
+
+/* ===========================
+BOTTOM NAV
+=========================== */
+
+.navbar{
+
+    background:white !important;
+
+    height:75px;
+
+    box-shadow:
+    0 -5px 20px rgba(0,0,0,.05);
+
+}
+
+.nav-link{
+
+    color:#94A3B8;
+
+    transition:.25s;
+
+}
+
+.nav-link i{
+
+    font-size:1.4rem;
+
+}
+
+.nav-link.active{
+
+    color:var(--primary);
+
+}
+
+.nav-link:hover{
+
+    color:var(--primary);
+
+}
+
+
+/* ===========================
+BADGES
+=========================== */
+
+.badge{
+
+    border-radius:30px;
+
+    padding:.45rem .75rem;
+
+}
+
+
+/* ===========================
+INPUTS
+=========================== */
+
+.form-control{
+
+    border-radius:14px;
+
+    border:1px solid var(--border);
+
+    padding:.8rem 1rem;
+
+}
+
+.form-control:focus{
+
+    box-shadow:none;
+
+    border-color:var(--primary);
+
+}
+
+
+/* ===========================
+MODAL
+=========================== */
+
+.modal-content{
+
+    border:none;
+
+    border-radius:22px;
+
+}
+
+
+/* ===========================
+UTILITY
+=========================== */
+
+.shadow-soft{
+
+    box-shadow:var(--shadow);
+
+}
+
+.rounded-xl{
+
+    border-radius:22px;
+
+}
+
+.text-light-custom{
+
+    color:var(--text-light);
+
+}
+
+
+/* ===========================
+ANIMATION
+=========================== */
+
+.fade-up{
+
+    animation:fadeUp .45s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .container{
+
+        padding-left:18px;
+        padding-right:18px;
+
+    }
+
+    header h3{
+
+        font-size:1.6rem;
+
+    }
+
+    .habit-card{
+
+        padding:16px;
+
+    }
+
+    .complete-btn{
+
+        width:42px;
+        height:42px;
+
+    }
+
+    .navbar{
+
+        height:72px;
+
+    }
+
+}
